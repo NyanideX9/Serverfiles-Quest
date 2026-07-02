@@ -1,0 +1,12 @@
+quest stash begin
+	state start begin
+		when warehouse_keeper.chat."Open Warehouse" begin
+			setskin(NOWINDOW)
+			game.open_safebox()
+		end
+		when warehouse_keeper.chat."Open Itemshop Storage" begin
+			setskin(NOWINDOW)
+			game.open_mall()
+		end
+	end
+end
